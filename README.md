@@ -53,7 +53,6 @@ This pack also overhauls many HUD icons, like hearts and hunger, to give it a un
 This pack has compatible functionality with many popular utility mods!
 
 ### Respackopts
-# EDIT
 Pack comes with the ability to use [Respackopts](https://modrinth.com/mod/respackopts) to customize your experience! You can turn off certain features of the pack you may not want and you can customize some settings, too
 
 ![Respackopts](https://github.com/user-attachments/assets/855de00e-819c-4ea4-9d52-46d35fa01b9a)
