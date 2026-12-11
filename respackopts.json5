@@ -26,7 +26,13 @@
 			braysFireflyBush: true,
 		},
 		"gui": {
+			customFont: true,
+			customExperienceBar: true,
+			customHearts: true,
+			customHunger: true,
+			customArmor: true,
 			hotbarSelectionColor: [
+			default,
 			red,
 			orange,
 			yellow,
@@ -36,7 +42,6 @@
 			rainbow,
 			black
 			],
-			customFont: true,
 		}
     }
 }

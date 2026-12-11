@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/iron_bars_post_ends",
-  "textures": {
-    "particle": "minecraft:block/copper/exposed_copper_bars",
-	"bars": "minecraft:block/copper/exposed_copper_bars"
-  }
-}

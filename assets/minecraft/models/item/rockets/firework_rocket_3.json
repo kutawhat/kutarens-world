@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/bray_generated",
+  "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "minecraft:item/rockets/firework_rocket_3",
     "layer1": "minecraft:item/rockets/firework_rocket_3_overlay"

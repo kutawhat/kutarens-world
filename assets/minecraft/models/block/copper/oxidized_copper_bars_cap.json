@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/iron_bars_cap",
-  "textures": {
-    "particle": "minecraft:block/copper/oxidized_copper_bars",
-	"bars": "minecraft:block/copper/oxidized_copper_bars"
-  }
-}

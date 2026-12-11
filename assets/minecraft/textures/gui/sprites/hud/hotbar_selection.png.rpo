@@ -1,6 +1,7 @@
 {
-    condition: "braysWorld.gui.hotbarSelectionColor.red",
+    condition: "braysWorld.gui.hotbarSelectionColor.default",
     fallbacks: [
+      "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_red.png",
       "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_orange.png",
 	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_yellow.png",
 	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_green.png",
@@ -8,5 +9,6 @@
 	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_purple.png",
 	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_rainbow.png",
 	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_black.png",
+	  "assets/minecraft/textures/gui/sprites/hud/hotbar_selection/hotbar_selection_old.png",
     ]
 }

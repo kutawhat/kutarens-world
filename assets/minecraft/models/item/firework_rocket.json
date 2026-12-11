@@ -1,7 +1,7 @@
 {
 	"format_version": "1.21.6",
 	"credit": "Bray was here :)",
-	"parent": "item/bray_generated",
+	"parent": "item/generated",
 	"textures": {
 		"layer0": "item/firework_rocket"
 	},
