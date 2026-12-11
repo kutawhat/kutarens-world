@@ -1,7 +1,7 @@
 {
   "pack": {
-    "description": "Kutaren was here!\n§fby Kutaren",
-    "min_format": 15,
+    	"description": "Kutaren was here!\n§fby Kutaren",
+    	"min_format": 84,
 	"max_format": 999
   }
 }
