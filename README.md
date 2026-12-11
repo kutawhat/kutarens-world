@@ -3,22 +3,12 @@
 <hr>
 <center>
 
-[![Discord](https://img.shields.io/discord/1237665202733056111?style=for-the-badge&logo=Discord&logoColor=white&label=Discord&color=728ADA)](https://discord.gg/H7JPX6hPQB)
-[![Youtube Channel](https://img.shields.io/badge/YouTube-Subscribe-FF0034?style=for-the-badge&logo=Youtube&logoColor=white&label=YouTube&color=FF0034)](https://www.youtube.com/@Braytonks)
-[![Modrinth Downloads](https://img.shields.io/modrinth/dt/3m9Mk7s6?style=for-the-badge&logo=modrinth&logoColor=white&label=Modrinth&color=1CD96A)](https://modrinth.com/user/Braytonks)
-
 </center>
 <hr>
 
 # A Vanilla+ Experience
 
 Welcome to Bray's official resource pack, **Bray's World!** This is a Vanilla+ pack that aims to maintain the base feel of the game while providing some 'extras' to spice things up and add some exciting, new variety.
-
--------------------
-
--------------------
-
--------------------
 
 
 ## Pack Features
@@ -33,7 +23,6 @@ Many unique block and item models have been added to enhance the visuals of Mine
 ![Custom Models - Gallery1](https://cdn.modrinth.com/data/cached_images/f15722c3bf31e2f7f4045ba3415474f72c1c367a.jpeg)
 ![Custom Models - Wooden Stairs](https://cdn.modrinth.com/data/cached_images/f6ae292b7bc615ba29b8e720bde8bf5867689b3a.png)
 
-![Custom Models - Ladder, Loom, Spyglass](https://cdn.modrinth.com/data/cached_images/a921c9f376a605334b6bd37fc8f2024f668a97f5.png)
 
 ![Custom Models - Fish and Doors](https://cdn.modrinth.com/data/cached_images/2705e03697e91c407044fd563c480fd852431eb7.png)
 
@@ -45,9 +34,6 @@ Many unique block and item models have been added to enhance the visuals of Mine
 Break up the obvious tiling of certain blocks in the game by adding randomly variated textures to add easy interest to your large, flat surfaces
 
 <center>
-
-![Variated Textures - Grass](https://cdn.modrinth.com/data/cached_images/c2f5226aa151b3378c80dd50855809310c6c49fc.png)
-**Grass Blocks**
 
 ![Variated Textures - Oak Planks](https://cdn.modrinth.com/data/cached_images/1aed5558eba2d837fd2935faaf7db8305782d94d.png)
 **Oak Planks**

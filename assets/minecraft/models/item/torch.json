@@ -1,7 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "minecraft:block/template_torch",
-	"textures": {
-		"torch": "block/torch"
-	}
-}

@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/iron_chain",
-  "textures": {
-    "layer0": "minecraft:block/copper/exposed_copper_chain_inventory"
-  }
-}

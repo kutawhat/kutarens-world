@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/foliage/leaf_litter/template_2segment",
-  "textures": {
-    "texture": "minecraft:block/foliage/leaf_litter1"
-  }
-}

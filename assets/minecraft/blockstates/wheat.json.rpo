@@ -1,4 +1,0 @@
-{
-    condition: "braysWorld.featureToggles.braysFloweringCrops",
-	fallbacks: "assets/minecraft/blockstates/flowering_crops/wheat_nf.json"
-}

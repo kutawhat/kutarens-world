@@ -15,15 +15,7 @@
     "shortcuts": [
         {
             "type": "link",
-            "target": "itemswapper:v2/copper/copper_trapdoor"
-        },
-        {
-            "type": "link",
             "target": "itemswapper:v2/copper/copper_grate"
-        },
-        {
-            "type": "link",
-            "target": "itemswapper:v2/copper/copper_door"
         },
         {
             "type": "link",

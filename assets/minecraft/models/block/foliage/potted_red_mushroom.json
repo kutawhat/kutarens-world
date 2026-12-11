@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/foliage/flower_pot_cross",
-  "textures": {
-    "plant": "minecraft:block/foliage/red_mushroom"
-  }
-}

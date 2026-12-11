@@ -1,9 +1,0 @@
-{
-	"format_version": "26.3",
-	"credit": "Bray Was Here :)",
-	"parent": "block/door/copper/copper_door_inventory",
-	"textures": {
-		"top": "block/copper/waxed_exposed_copper_door_top",
-		"bottom": "block/copper/waxed_exposed_copper_door_bottom"
-	}
-}

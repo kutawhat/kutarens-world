@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/templates/template_fence_post",
-  "textures": {
-    "planks": "minecraft:block/planks/poplar/poplar_fence",
-	"particle": "minecraft:block/planks/poplar/poplar_fence"
-  }
-}

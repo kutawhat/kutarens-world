@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "minecraft:block/copper/waxed_exposed_chiseled_copper"
-  }
-}

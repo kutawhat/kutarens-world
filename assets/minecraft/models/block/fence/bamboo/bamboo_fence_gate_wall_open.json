@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/templates/template_fence_gate_wall_open",
-  "textures": {
-    "planks": "minecraft:block/planks/bamboo/bamboo_fence",
-	"particle": "minecraft:block/planks/bamboo/bamboo_fence"
-  }
-}

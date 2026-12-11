@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/beds/template_bed",
-  "textures": {
-    "particle": "minecraft:block/light_gray_wool",
-	"bed": "minecraft:block/light_gray_bed"
-  }
-}

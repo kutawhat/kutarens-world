@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bray:item/custom/elytra/elytra_easel"
-  }
-}

@@ -1,8 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "block/iron_chain",
-	"textures": {
-		"particle": "block/copper/copper_chain",
-		"all": "block/copper/copper_chain"
-	}
-}

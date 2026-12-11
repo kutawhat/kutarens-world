@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/templates/template_fence_gate_inventory",
-  "textures": {
-    "fence": "minecraft:block/planks/warped/warped_fence",
-	"particle": "minecraft:block/planks/warped/warped_fence"
-	}
-}

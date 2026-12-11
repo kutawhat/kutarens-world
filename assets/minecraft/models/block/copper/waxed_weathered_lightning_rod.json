@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/copper/lightning_rod",
-  "textures": {
-    "particle": "minecraft:block/copper/waxed_weathered_lightning_rod",
-	"texture": "minecraft:block/copper/waxed_weathered_lightning_rod"
-  }
-}

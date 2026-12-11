@@ -1,9 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "block/foliage/template_potted_sapling",
-	"textures": {
-		"soil": "block/dirt/dirt1",
-		"tree": "block/foliage/birch_mini",
-		"sapling": "block/foliage/birch_sapling"
-	}
-}

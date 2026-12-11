@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/crops/crop_tall",
-  "textures": {
-    "crop": "minecraft:block/crops/wheat_stage0"
-  }
-}

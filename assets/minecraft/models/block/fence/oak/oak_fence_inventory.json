@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/templates/template_fence_inventory",
-  "textures": {
-    "fence": "minecraft:block/planks/oak/oak_fence"
-  }
-}

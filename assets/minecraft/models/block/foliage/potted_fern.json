@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/foliage/tinted_flower_pot_cross",
-  "textures": {
-    "particle": "minecraft:block/foliage/fern",
-	"plant": "minecraft:block/foliage/fern"
-  }
-}

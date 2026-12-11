@@ -1,8 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "block/door/copper/copper_door_top_right_open",
-	"textures": {
-		"top": "block/door/copper/exposed_copper_door_top",
-		"particle": "block/door/copper/exposed_copper_door_top"
-	}
-}

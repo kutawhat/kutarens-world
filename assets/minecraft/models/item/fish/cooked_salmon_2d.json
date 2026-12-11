@@ -1,8 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "minecraft:item/generated",
-	"textures": {
-		"particle": "item/fish/cooked_salmon",
-		"layer0": "item/fish/cooked_salmon"
-	}
-}

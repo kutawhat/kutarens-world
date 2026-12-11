@@ -1,7 +1,0 @@
-{
-	"credit": "Bray was here :)",
-	"parent": "minecraft:block/foliage/flower_pot_cross",
-	"textures": {
-		"plant": "block/foliage/warped_fungus"
-	}
-}
