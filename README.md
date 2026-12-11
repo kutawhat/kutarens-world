@@ -1,10 +1,13 @@
-![Bray's World Banner](https://cdn.modrinth.com/data/cached_images/c6a81060c35e26bf41bb5100f5983c9bb828aa11.jpeg)
+![Kutaren's World Banner](https://github.com/user-attachments/assets/f552e42b-4ceb-4e7e-881f-948a7675b996)
 
-<hr>
+
+
+
+<!-- <hr>
 <center>
 
 </center>
-<hr>
+<hr> -->
 
 # A Vanilla+ Experience with tweaks
 
@@ -43,8 +46,8 @@ Break up the obvious tiling of certain blocks in the game by adding randomly var
 ### Custom GUI Elements
 This pack also overhauls many HUD icons, like hearts and hunger, to give it a unique visual identity
 
-# EDIT
-![HUD](https://cdn.modrinth.com/data/cached_images/530983c331d675707609d2bb7b3bba692396cf58.jpeg)
+![HUD](https://github.com/user-attachments/assets/ff7f956e-2eed-496d-9aba-7bf31e958531)
+
 
 ## Mod Compatability
 This pack has compatible functionality with many popular utility mods!
@@ -53,7 +56,8 @@ This pack has compatible functionality with many popular utility mods!
 # EDIT
 Pack comes with the ability to use [Respackopts](https://modrinth.com/mod/respackopts) to customize your experience! You can turn off certain features of the pack you may not want and you can customize some settings, too
 
-![Respackopts](https://cdn.modrinth.com/data/cached_images/72a42019e8df215ecbdda7d43abc46eae8a5ba2f.jpeg)
+![Respackopts](https://github.com/user-attachments/assets/855de00e-819c-4ea4-9d52-46d35fa01b9a)
+
 
 ### Other Mods
 
