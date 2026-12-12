@@ -32,7 +32,7 @@
 			camel: true,
 			mooshroom: true,
 			frog: true,
-			goat: true,
+			goat: false,
 			donkey: true,
 			horse: true,
 			llama: true,
